@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Your Car - AutoMarket</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Auto<span>Market</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Browse</a></li>
+        <li><a href="premium.html">Premium</a></li>
+        <li><a href="sell.html" class="active">Sell Your Car</a></li>
+        <li><a href="sell.html"><button class="btn">List a Car</button></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Sell your car the <span>smart</span> way.</h1>
+    <p>List your vehicle in minutes and reach thousands of buyers nationwide.</p>
+  </section>
+
+  <main class="section">
+    <h2 class="section-title"><span class="accent"></span>List Your Car</h2>
+    <p class="section-subtitle">Fill in the details below to get your listing live.</p>
+
+    <div class="form-wrapper">
+      <div id="formSuccess" class="form-success"></div>
+
+      <form id="sellForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sellMake">Automaker *</label>
+            <select id="sellMake" name="make" required></select>
+          </div>
+          <div class="form-group">
+            <label for="sellModel">Model *</label>
+            <input type="text" id="sellModel" name="model" placeholder="e.g., Mustang GT" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sellYear">Year *</label>
+            <input type="number" id="sellYear" name="year" min="1950" max="2026" placeholder="2023" required>
+          </div>
+          <div class="form-group">
+            <label for="sellMileage">Mileage *</label>
+            <input type="number" id="sellMileage" name="mileage" min="0" placeholder="25000" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sellPrice">Asking price (USD) *</label>
+            <input type="number" id="sellPrice" name="price" min="0" placeholder="29500" required>
+          </div>
+          <div class="form-group">
+            <label for="sellFuel">Fuel type *</label>
+            <select id="sellFuel" name="fuel" required>
+              <option value="">Select fuel type</option>
+              <option>Petrol</option>
+              <option>Diesel</option>
+              <option>Hybrid</option>
+              <option>Electric</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sellTransmission">Transmission *</label>
+            <select id="sellTransmission" name="transmission" required>
+              <option value="">Select</option>
+              <option>Automatic</option>
+              <option>Manual</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="sellColor">Color</label>
+            <input type="text" id="sellColor" name="color" placeholder="e.g., Pearl White">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="sellPhotos">Upload photos</label>
+          <input type="file" id="sellPhotos" name="photos" accept="image/*" multiple>
+        </div>
+
+        <div class="form-group">
+          <label for="sellDescription">Description *</label>
+          <textarea id="sellDescription" name="description" placeholder="Tell buyers about the condition, history, and features..." required></textarea>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="sellName">Your name *</label>
+            <input type="text" id="sellName" name="name" placeholder="Jane Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="sellEmail">Contact email *</label>
+            <input type="email" id="sellEmail" name="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn form-submit">Submit Listing</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h4>AutoMarket</h4>
+        <p>The trusted way to buy and sell cars online.</p>
+      </div>
+      <div>
+        <h4>Browse</h4>
+        <ul>
+          <li><a href="index.html">All Cars</a></li>
+          <li><a href="premium.html">Premium</a></li>
+          <li><a href="sell.html">Sell Your Car</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>support@automarket.example</li>
+          <li>+1 (555) 123-4567</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 AutoMarket. All rights reserved.</div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
